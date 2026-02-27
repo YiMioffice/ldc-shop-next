@@ -1,0 +1,27 @@
+{
+    "name": "ldc-shop-next",
+    "main": "worker-entry.mjs",
+    "keep_names": true,
+    "compatibility_date": "2025-11-12",
+    "compatibility_flags": [
+        "nodejs_compat"
+    ],
+    "assets": {
+        "directory": ".open-next/assets",
+        "binding": "ASSETS"
+    },
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "ldc-shop-next","database_id": "65b3d26f-516d-425f-b8cd-ca052a9b4d72"
+        }
+    ],
+    "triggers": {
+        "crons": [
+            "* * * * *"
+        ]
+    },
+    "observability": {
+        "enabled": true
+    }
+}

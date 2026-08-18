@@ -1,3 +1,5 @@
+
+
 # LDC Shop (Cloudflare Workers Edition)
 
 
@@ -189,7 +191,7 @@
 | `MERCHANT_ID` | EPay 商户 ID（建议 Secret） |
 | `MERCHANT_KEY` | EPay 商户 Key（Secret） |
 | `AUTH_SECRET` | NextAuth 加密密钥（Secret） |
-| `ADMIN_USERS` | 管理员的 Linux DO 用户名 (name)，逗号分隔。例如: `zhangsan,lisi` |
+| `ADMIN_USERS` | 管理员的 Linux DO 用户名 (username)，逗号分隔。例如: `zhangsan,lisi` |
 | `NEXT_PUBLIC_APP_URL` | 部署后的完整 URL (用于回调，必须 Text) |
 
 ## 📄 许可证
